@@ -1,0 +1,633 @@
+{
+ "A_d100": {
+  "n": 60,
+  "hits": {
+   "FUSE_new": 59,
+   "KG_new": 53,
+   "FUSE_old": 58,
+   "KG_old": 53,
+   "PLF": 19,
+   "ER": 36,
+   "GR": 39,
+   "ED": 35,
+   "BN": 8
+  }
+ },
+ "A_d200": {
+  "n": 60,
+  "hits": {
+   "FUSE_new": 60,
+   "KG_new": 56,
+   "FUSE_old": 56,
+   "KG_old": 56,
+   "PLF": 8,
+   "ER": 40,
+   "GR": 39,
+   "ED": 36,
+   "BN": 8
+  }
+ },
+ "A_all": {
+  "n": 120,
+  "hits": {
+   "FUSE_new": 119,
+   "KG_new": 109,
+   "FUSE_old": 114,
+   "KG_old": 109,
+   "PLF": 27,
+   "ER": 76,
+   "GR": 78,
+   "ED": 71,
+   "BN": 16
+  }
+ },
+ "gap_A_d=100": {
+  "ok": 53,
+  "under": 6,
+  "over": 1,
+  "max": 7
+ },
+ "gap_A_d=200": {
+  "ok": 56,
+  "under": 4,
+  "max": 7
+ },
+ "gap_B": {
+  "ok": 17,
+  "under": 7,
+  "max": 7
+ },
+ "A_d100_linear": {
+  "n": 8,
+  "hits": {
+   "FUSE_new": 8,
+   "KG_new": 8,
+   "FUSE_old": 8,
+   "KG_old": 8,
+   "PLF": 8,
+   "ER": 4,
+   "GR": 8,
+   "ED": 8,
+   "BN": 8
+  }
+ },
+ "A_d100_nonlinear, similar strength": {
+  "n": 32,
+  "hits": {
+   "FUSE_new": 31,
+   "KG_new": 25,
+   "FUSE_old": 30,
+   "KG_old": 25,
+   "PLF": 11,
+   "ER": 32,
+   "GR": 29,
+   "ED": 24,
+   "BN": 0
+  }
+ },
+ "A_d100_nonlinear, dominant": {
+  "n": 20,
+  "hits": {
+   "FUSE_new": 20,
+   "KG_new": 20,
+   "FUSE_old": 20,
+   "KG_old": 20,
+   "PLF": 0,
+   "ER": 0,
+   "GR": 2,
+   "ED": 3,
+   "BN": 0
+  }
+ },
+ "A_d200_linear": {
+  "n": 8,
+  "hits": {
+   "FUSE_new": 8,
+   "KG_new": 8,
+   "FUSE_old": 8,
+   "KG_old": 8,
+   "PLF": 8,
+   "ER": 7,
+   "GR": 8,
+   "ED": 8,
+   "BN": 8
+  }
+ },
+ "A_d200_nonlinear, similar strength": {
+  "n": 32,
+  "hits": {
+   "FUSE_new": 32,
+   "KG_new": 28,
+   "FUSE_old": 28,
+   "KG_old": 28,
+   "PLF": 0,
+   "ER": 32,
+   "GR": 29,
+   "ED": 24,
+   "BN": 0
+  }
+ },
+ "A_d200_nonlinear, dominant": {
+  "n": 20,
+  "hits": {
+   "FUSE_new": 20,
+   "KG_new": 20,
+   "FUSE_old": 20,
+   "KG_old": 20,
+   "PLF": 0,
+   "ER": 1,
+   "GR": 2,
+   "ED": 4,
+   "BN": 0
+  }
+ },
+ "misses": [
+  {
+   "d": 200,
+   "hw": 64,
+   "cell": 10,
+   "rep": 0,
+   "k": 7,
+   "FUSE_new": 7,
+   "KG_new": 1,
+   "FUSE_old": 64,
+   "KG_old": 64,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "G2_by_sigma": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    64,
+    6,
+    6,
+    6
+   ],
+   "G1cap_by_sigma": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "desc": "nonlinear k=7 bal gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 64,
+   "cell": 10,
+   "rep": 2,
+   "k": 7,
+   "FUSE_new": 7,
+   "KG_new": 1,
+   "FUSE_old": 64,
+   "KG_old": 64,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "G2_by_sigma": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    63,
+    1,
+    1,
+    6
+   ],
+   "G1cap_by_sigma": [
+    1,
+    1,
+    1,
+    6
+   ],
+   "desc": "nonlinear k=7 bal gauss tau=0.1"
+  },
+  {
+   "d": 100,
+   "hw": 64,
+   "cell": 6,
+   "rep": 1,
+   "k": 5,
+   "FUSE_new": 6,
+   "KG_new": 6,
+   "FUSE_old": 6,
+   "KG_old": 6,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "G2_by_sigma": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "G2cap_by_sigma": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "G1_by_sigma": [
+    6,
+    4,
+    4,
+    4
+   ],
+   "G1cap_by_sigma": [
+    6,
+    4,
+    4,
+    4
+   ],
+   "desc": "nonlinear k=5 bal gauss tau=0.1"
+  },
+  {
+   "d": 100,
+   "hw": 64,
+   "cell": 6,
+   "rep": 3,
+   "k": 5,
+   "FUSE_new": 5,
+   "KG_new": 4,
+   "FUSE_old": 6,
+   "KG_old": 6,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "G2_by_sigma": [
+    6,
+    6,
+    4,
+    4
+   ],
+   "G2cap_by_sigma": [
+    6,
+    6,
+    4,
+    4
+   ],
+   "G1_by_sigma": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "G1cap_by_sigma": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "desc": "nonlinear k=5 bal gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 64,
+   "cell": 10,
+   "rep": 1,
+   "k": 7,
+   "FUSE_new": 7,
+   "KG_new": 1,
+   "FUSE_old": 64,
+   "KG_old": 64,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "G2_by_sigma": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    64,
+    1,
+    1,
+    6
+   ],
+   "G1cap_by_sigma": [
+    1,
+    1,
+    1,
+    6
+   ],
+   "desc": "nonlinear k=7 bal gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 64,
+   "cell": 10,
+   "rep": 3,
+   "k": 7,
+   "FUSE_new": 7,
+   "KG_new": 1,
+   "FUSE_old": 64,
+   "KG_old": 64,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "G2_by_sigma": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    64,
+    1,
+    1,
+    1
+   ],
+   "G1cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "desc": "nonlinear k=7 bal gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 32,
+   "cell": 6,
+   "rep": 0,
+   "k": 5,
+   "FUSE_new": 5,
+   "KG_new": 1,
+   "FUSE_old": 32,
+   "KG_old": 32,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "G2_by_sigma": [
+    32,
+    32,
+    32,
+    32
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    32,
+    1,
+    1,
+    1
+   ],
+   "G1cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "desc": "nonlinear k=5 bal gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 32,
+   "cell": 10,
+   "rep": 0,
+   "k": 7,
+   "FUSE_new": 7,
+   "KG_new": 1,
+   "FUSE_old": 32,
+   "KG_old": 32,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "G2_by_sigma": [
+    32,
+    32,
+    32,
+    32
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    32,
+    32,
+    1,
+    1
+   ],
+   "G1cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "desc": "nonlinear k=7 bal gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 32,
+   "cell": 11,
+   "rep": 0,
+   "k": 7,
+   "FUSE_new": 6,
+   "KG_new": 6,
+   "FUSE_old": 6,
+   "KG_old": 6,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 10,
+   "G2_by_sigma": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "G2cap_by_sigma": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "G1_by_sigma": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "G1cap_by_sigma": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "desc": "nonlinear k=7 dom gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 32,
+   "cell": 6,
+   "rep": 1,
+   "k": 5,
+   "FUSE_new": 5,
+   "KG_new": 1,
+   "FUSE_old": 32,
+   "KG_old": 32,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "G2_by_sigma": [
+    32,
+    32,
+    32,
+    32
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    32,
+    1,
+    1,
+    1
+   ],
+   "G1cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "desc": "nonlinear k=5 bal gauss tau=0.1"
+  },
+  {
+   "d": 200,
+   "hw": 32,
+   "cell": 10,
+   "rep": 1,
+   "k": 7,
+   "FUSE_new": 7,
+   "KG_new": 1,
+   "FUSE_old": 32,
+   "KG_old": 32,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "G2_by_sigma": [
+    32,
+    32,
+    32,
+    32
+   ],
+   "G2cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "G1_by_sigma": [
+    32,
+    32,
+    1,
+    1
+   ],
+   "G1cap_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "desc": "nonlinear k=7 bal gauss tau=0.1"
+  }
+ ],
+ "paired_A": {
+  "only_new": 5,
+  "only_old": 0,
+  "differ": 5
+ },
+ "paired_B": {
+  "only_new": 4,
+  "only_old": 0,
+  "differ": 4
+ },
+ "B_hw32": {
+  "n": 12,
+  "hits": {
+   "FUSE_new": 11,
+   "KG_new": 7,
+   "FUSE_old": 7,
+   "KG_old": 7,
+   "PLF": 0,
+   "ER": 6,
+   "GR": 6,
+   "ED": 5,
+   "BN": 0
+  }
+ },
+ "B_hw128": {
+  "n": 12,
+  "hits": {
+   "FUSE_new": 12,
+   "KG_new": 10,
+   "FUSE_old": 12,
+   "KG_old": 10,
+   "PLF": 4,
+   "ER": 6,
+   "GR": 7,
+   "ED": 6,
+   "BN": 0
+  }
+ },
+ "reading": {
+  "new_not_worse_than_old_in_A": true,
+  "max_gap_estimate_new": 7,
+  "best_competitor_by_d": {
+   "100": 39,
+   "200": 40
+  },
+  "adopt": true
+ }
+}

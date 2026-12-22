@@ -1,0 +1,164 @@
+{
+ "sim192": {
+  "n": 192,
+  "same_gap": 183,
+  "tie_changed_gap": 1,
+  "has_level_above_kmax": 8,
+  "fused_correct_old": 192,
+  "fused_correct_new": 192,
+  "gap_old": {
+   "ok": 172,
+   "under": 20
+  },
+  "gap_new": {
+   "ok": 172,
+   "under": 20
+  }
+ },
+ "val": {
+  "n": 30,
+  "match_duet": 30,
+  "fused_correct_old": 30,
+  "fused_correct_new": 30,
+  "fused_same": 30,
+  "gap_old": {
+   "under": 6,
+   "ok": 24
+  },
+  "gap_new": {
+   "under": 6,
+   "ok": 24
+  },
+  "gap_changed": [],
+  "het": [
+   {
+    "G2": [
+     49,
+     49,
+     3,
+     3
+    ],
+    "G2cap": [
+     3,
+     3,
+     3,
+     3
+    ],
+    "KG_new": 3
+   },
+   {
+    "G2": [
+     47,
+     47,
+     3,
+     3
+    ],
+    "G2cap": [
+     3,
+     3,
+     3,
+     3
+    ],
+    "KG_new": 3
+   },
+   {
+    "G2": [
+     47,
+     47,
+     47,
+     3
+    ],
+    "G2cap": [
+     3,
+     3,
+     3,
+     3
+    ],
+    "KG_new": 3
+   }
+  ]
+ },
+ "sim222": {
+  "fused_correct_old": 222,
+  "fused_correct_new": 222,
+  "gap_old": {
+   "ok": 196,
+   "under": 26
+  },
+  "gap_new": {
+   "ok": 196,
+   "under": 26
+  }
+ },
+ "val_slices": {
+  "nonlinear_dominant": {
+   "n": 9,
+   "gap_new_ok": 9,
+   "gap_old_ok": 9
+  },
+  "linear_dominant": {
+   "n": 3,
+   "gap_new_ok": 3,
+   "gap_old_ok": 3
+  }
+ },
+ "emp_p25": {
+  "full_old": 3,
+  "full_new": 3,
+  "full_small_grid_all_positions": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "full_small_grid_first_kmax": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "boot_old": {
+   "3": 40
+  },
+  "boot_new": {
+   "3": 40
+  },
+  "boot_source": {
+   "stored": 40
+  }
+ },
+ "emp_p98": {
+  "full_old": 3,
+  "full_new": 3,
+  "full_small_grid_all_positions": [
+   97,
+   97,
+   97,
+   3
+  ],
+  "full_small_grid_first_kmax": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "boot_old": {
+   "3": 38,
+   "6": 1,
+   "5": 1
+  },
+  "boot_new": {
+   "3": 40
+  },
+  "boot_source": {
+   "stored": 35,
+   "implied": 4,
+   "retrained": 1
+  }
+ },
+ "emp_check_boot20": {
+  "match_duet": true,
+  "FUSE_old": 6,
+  "FUSE_new": 3
+ }
+}

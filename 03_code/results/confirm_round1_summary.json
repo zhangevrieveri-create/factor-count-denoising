@@ -1,0 +1,4166 @@
+{
+ "n_runs": 240,
+ "cells": [
+  {
+   "d": 100,
+   "cell": 0,
+   "label": "nonlinear k=1 equal τ=0.1",
+   "k": 1,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 2,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     5
+    ],
+    "ER": [],
+    "GR": [
+     3,
+     5
+    ],
+    "ED": [
+     7,
+     8
+    ],
+    "BN": [
+     5
+    ]
+   },
+   "pc1_share_mean": 0.9326550940497952
+  },
+  {
+   "d": 100,
+   "cell": 1,
+   "label": "nonlinear k=1 equal τ=0.3",
+   "k": 1,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     3,
+     4,
+     5
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [
+     5,
+     6
+    ],
+    "BN": [
+     3
+    ]
+   },
+   "pc1_share_mean": 0.8536693334575026
+  },
+  {
+   "d": 100,
+   "cell": 2,
+   "label": "nonlinear k=3 equal τ=0.1",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 1,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     31,
+     34,
+     37,
+     39,
+     40,
+     41
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.3825097784912608
+  },
+  {
+   "d": 100,
+   "cell": 3,
+   "label": "nonlinear k=3 equal τ=0.3",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 3,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     12,
+     13,
+     14
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.35495849932333934
+  },
+  {
+   "d": 100,
+   "cell": 4,
+   "label": "nonlinear k=3 dominant τ=0.1",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 1,
+    "ED": 1,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     20
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1,
+     2
+    ],
+    "ED": [
+     2,
+     5,
+     6
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.7475266025992512
+  },
+  {
+   "d": 100,
+   "cell": 5,
+   "label": "nonlinear k=3 dominant τ=0.3",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 1,
+    "GR": 2,
+    "ED": 4,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     5,
+     7,
+     8,
+     9,
+     12,
+     13
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1,
+     4
+    ],
+    "ED": [
+     4,
+     5
+    ],
+    "BN": [
+     6,
+     7
+    ]
+   },
+   "pc1_share_mean": 0.6934057657133652
+  },
+  {
+   "d": 100,
+   "cell": 6,
+   "label": "nonlinear k=5 equal τ=0.1",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 5,
+    "PLF": 8,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [
+     4
+    ],
+    "PLF": [],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.24025798346750615
+  },
+  {
+   "d": 100,
+   "cell": 7,
+   "label": "nonlinear k=5 equal τ=0.3",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 8,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     8,
+     9,
+     10
+    ]
+   },
+   "pc1_share_mean": 0.2511838728011821
+  },
+  {
+   "d": 100,
+   "cell": 8,
+   "label": "nonlinear k=5 dominant τ=0.1",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 0,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     9,
+     16,
+     20,
+     23,
+     25,
+     32,
+     38
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1,
+     2,
+     4
+    ],
+    "ED": [
+     3,
+     8,
+     9
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.687799043753056
+  },
+  {
+   "d": 100,
+   "cell": 9,
+   "label": "nonlinear k=5 dominant τ=0.3",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 0,
+    "ED": 1,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     7,
+     8,
+     9,
+     11,
+     14
+    ],
+    "ER": [
+     1,
+     2
+    ],
+    "GR": [
+     1,
+     3
+    ],
+    "ED": [
+     1,
+     2,
+     3,
+     8
+    ],
+    "BN": [
+     8,
+     9
+    ]
+   },
+   "pc1_share_mean": 0.6351589225702824
+  },
+  {
+   "d": 100,
+   "cell": 10,
+   "label": "nonlinear k=7 equal τ=0.1",
+   "k": 7,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 0,
+    "PLF": 2,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [
+     1,
+     6
+    ],
+    "PLF": [
+     64
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.1910523368081536
+  },
+  {
+   "d": 100,
+   "cell": 11,
+   "label": "nonlinear k=7 dominant τ=0.1",
+   "k": 7,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 0,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     18,
+     20,
+     22,
+     23,
+     26,
+     33
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1,
+     2
+    ],
+    "ED": [
+     2,
+     3,
+     4
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.6812131606114233
+  },
+  {
+   "d": 100,
+   "cell": 12,
+   "label": "linear k=5 dominant τ=0.3",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 8,
+    "ER": 1,
+    "GR": 8,
+    "ED": 8,
+    "BN": 8
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [],
+    "ER": [
+     1
+    ],
+    "GR": [],
+    "ED": [],
+    "BN": []
+   },
+   "pc1_share_mean": 0.7902176726436125
+  },
+  {
+   "d": 100,
+   "cell": 13,
+   "label": "linear k=3 equal heteroskedastic",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 8,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 8
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": []
+   },
+   "pc1_share_mean": 0.35653029897838917
+  },
+  {
+   "d": 100,
+   "cell": 14,
+   "label": "nonlinear k=3 equal t3 τ=0.2",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 7,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [
+     13,
+     18,
+     23,
+     29,
+     34
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [
+     4
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.3696229512323761
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "label": "nonlinear k=1 equal τ=0.1",
+   "k": 1,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 3,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     55,
+     59,
+     60,
+     61,
+     62
+    ],
+    "KG": [
+     55,
+     59,
+     60,
+     61,
+     62
+    ],
+    "PLF": [
+     5,
+     6,
+     7
+    ],
+    "ER": [],
+    "GR": [
+     3,
+     5
+    ],
+    "ED": [
+     7,
+     8
+    ],
+    "BN": [
+     5,
+     6
+    ]
+   },
+   "pc1_share_mean": 0.9373299715704823
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "label": "nonlinear k=1 equal τ=0.3",
+   "k": 1,
+   "R": 8,
+   "hits": {
+    "FUSE": 1,
+    "KG": 1,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     33,
+     36,
+     37,
+     39,
+     42
+    ],
+    "KG": [
+     33,
+     36,
+     37,
+     39,
+     42
+    ],
+    "PLF": [
+     4,
+     5
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [
+     5,
+     6
+    ],
+    "BN": [
+     3,
+     4
+    ]
+   },
+   "pc1_share_mean": 0.8494073292624221
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "label": "nonlinear k=3 equal τ=0.1",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     60,
+     63,
+     66,
+     70,
+     74
+    ],
+    "KG": [
+     60,
+     63,
+     66,
+     70,
+     74
+    ],
+    "PLF": [
+     35,
+     38,
+     39,
+     40,
+     46,
+     52,
+     57
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.36106965124764373
+  },
+  {
+   "d": 200,
+   "cell": 3,
+   "label": "nonlinear k=3 equal τ=0.3",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 6,
+    "KG": 6,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     49,
+     55
+    ],
+    "KG": [
+     49,
+     55
+    ],
+    "PLF": [
+     14,
+     15,
+     18,
+     23,
+     26,
+     28,
+     34
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.32897668477064723
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "label": "nonlinear k=3 dominant τ=0.1",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 2,
+    "ED": 2,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     57,
+     60,
+     62,
+     64
+    ],
+    "KG": [
+     57,
+     60,
+     62,
+     64
+    ],
+    "PLF": [
+     16,
+     18,
+     20,
+     24,
+     25,
+     26,
+     28
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1
+    ],
+    "ED": [
+     4,
+     5,
+     7
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.7432110889760127
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "label": "nonlinear k=3 dominant τ=0.3",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 4,
+    "ED": 2,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "KG": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "PLF": [
+     10,
+     11,
+     12,
+     19
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1
+    ],
+    "ED": [
+     4,
+     5
+    ],
+    "BN": [
+     8,
+     9,
+     10
+    ]
+   },
+   "pc1_share_mean": 0.66739362138476
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "label": "nonlinear k=5 equal τ=0.1",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     73,
+     75,
+     77,
+     80,
+     83,
+     85,
+     87
+    ],
+    "KG": [
+     73,
+     75,
+     77,
+     80,
+     83,
+     85,
+     87
+    ],
+    "PLF": [
+     64
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.25039289989009417
+  },
+  {
+   "d": 200,
+   "cell": 7,
+   "label": "nonlinear k=5 equal τ=0.3",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 0,
+    "PLF": 1,
+    "ER": 8,
+    "GR": 8,
+    "ED": 7,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [
+     1
+    ],
+    "PLF": [
+     50,
+     53,
+     56,
+     59,
+     60,
+     62,
+     64
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [
+     10
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.22562487936860848
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "label": "nonlinear k=5 dominant τ=0.1",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 0,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     56,
+     57,
+     58,
+     60,
+     61
+    ],
+    "KG": [
+     56,
+     57,
+     58,
+     60,
+     61
+    ],
+    "PLF": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1
+    ],
+    "ED": [
+     2,
+     3,
+     4,
+     7,
+     10
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.6959488575315521
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "label": "nonlinear k=5 dominant τ=0.3",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 0,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     36,
+     37,
+     38,
+     41,
+     42,
+     43,
+     45
+    ],
+    "KG": [
+     36,
+     37,
+     38,
+     41,
+     42,
+     43,
+     45
+    ],
+    "PLF": [
+     8,
+     9,
+     12,
+     16,
+     20
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1,
+     3
+    ],
+    "ED": [
+     2,
+     3,
+     7,
+     8
+    ],
+    "BN": [
+     9,
+     10
+    ]
+   },
+   "pc1_share_mean": 0.6423998146158503
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "label": "nonlinear k=7 equal τ=0.1",
+   "k": 7,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     69,
+     70,
+     72,
+     73,
+     75
+    ],
+    "KG": [
+     69,
+     70,
+     72,
+     73,
+     75
+    ],
+    "PLF": [
+     64
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.1862433360870006
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "label": "nonlinear k=7 dominant τ=0.1",
+   "k": 7,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 0,
+    "ER": 0,
+    "GR": 0,
+    "ED": 0,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     54,
+     56,
+     58,
+     59,
+     61,
+     64,
+     65
+    ],
+    "KG": [
+     54,
+     56,
+     58,
+     59,
+     61,
+     64,
+     65
+    ],
+    "PLF": [
+     28,
+     31,
+     34,
+     37,
+     42,
+     43,
+     48,
+     52
+    ],
+    "ER": [
+     1
+    ],
+    "GR": [
+     1,
+     2,
+     3
+    ],
+    "ED": [
+     2,
+     3,
+     4
+    ],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.7046324405191576
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "label": "linear k=5 dominant τ=0.3",
+   "k": 5,
+   "R": 8,
+   "hits": {
+    "FUSE": 0,
+    "KG": 0,
+    "PLF": 8,
+    "ER": 7,
+    "GR": 8,
+    "ED": 8,
+    "BN": 8
+   },
+   "wrong": {
+    "FUSE": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     37,
+     38
+    ],
+    "KG": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     37,
+     38
+    ],
+    "PLF": [],
+    "ER": [
+     1
+    ],
+    "GR": [],
+    "ED": [],
+    "BN": []
+   },
+   "pc1_share_mean": 0.7889421392413912
+  },
+  {
+   "d": 200,
+   "cell": 13,
+   "label": "linear k=3 equal heteroskedastic",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 8,
+    "KG": 8,
+    "PLF": 8,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 8
+   },
+   "wrong": {
+    "FUSE": [],
+    "KG": [],
+    "PLF": [],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": []
+   },
+   "pc1_share_mean": 0.3508131243161294
+  },
+  {
+   "d": 200,
+   "cell": 14,
+   "label": "nonlinear k=3 equal t3 τ=0.2",
+   "k": 3,
+   "R": 8,
+   "hits": {
+    "FUSE": 2,
+    "KG": 2,
+    "PLF": 0,
+    "ER": 8,
+    "GR": 8,
+    "ED": 8,
+    "BN": 0
+   },
+   "wrong": {
+    "FUSE": [
+     52,
+     53,
+     54,
+     57
+    ],
+    "KG": [
+     52,
+     53,
+     54,
+     57
+    ],
+    "PLF": [
+     14,
+     27,
+     35,
+     36,
+     37,
+     40,
+     46
+    ],
+    "ER": [],
+    "GR": [],
+    "ED": [],
+    "BN": [
+     10
+    ]
+   },
+   "pc1_share_mean": 0.35083411892929084
+  }
+ ],
+ "by_d": {
+  "100": {
+   "n": 120,
+   "FUSE": 120,
+   "FUSE_under": 0,
+   "FUSE_over": 0,
+   "KG": 109,
+   "KG_under": 11,
+   "KG_over": 0,
+   "PLF": 38,
+   "PLF_under": 0,
+   "PLF_over": 82,
+   "ER": 74,
+   "ER_under": 46,
+   "ER_over": 0,
+   "GR": 77,
+   "GR_under": 36,
+   "GR_over": 7,
+   "ED": 69,
+   "ED_under": 20,
+   "ED_over": 31,
+   "BN": 16,
+   "BN_under": 0,
+   "BN_over": 104
+  },
+  "200": {
+   "n": 120,
+   "FUSE": 25,
+   "FUSE_under": 0,
+   "FUSE_over": 95,
+   "KG": 17,
+   "KG_under": 8,
+   "KG_over": 95,
+   "PLF": 17,
+   "PLF_under": 0,
+   "PLF_over": 103,
+   "ER": 79,
+   "ER_under": 41,
+   "ER_over": 0,
+   "GR": 81,
+   "GR_under": 34,
+   "GR_over": 5,
+   "ED": 67,
+   "ED_under": 19,
+   "ED_over": 34,
+   "BN": 16,
+   "BN_under": 0,
+   "BN_over": 104
+  }
+ },
+ "by_group": {
+  "linear|100": {
+   "n": 16,
+   "FUSE": 16,
+   "FUSE_under": 0,
+   "FUSE_over": 0,
+   "KG": 16,
+   "KG_under": 0,
+   "KG_over": 0,
+   "PLF": 16,
+   "PLF_under": 0,
+   "PLF_over": 0,
+   "ER": 9,
+   "ER_under": 7,
+   "ER_over": 0,
+   "GR": 16,
+   "GR_under": 0,
+   "GR_over": 0,
+   "ED": 16,
+   "ED_under": 0,
+   "ED_over": 0,
+   "BN": 16,
+   "BN_under": 0,
+   "BN_over": 0
+  },
+  "linear|200": {
+   "n": 16,
+   "FUSE": 8,
+   "FUSE_under": 0,
+   "FUSE_over": 8,
+   "KG": 8,
+   "KG_under": 0,
+   "KG_over": 8,
+   "PLF": 16,
+   "PLF_under": 0,
+   "PLF_over": 0,
+   "ER": 15,
+   "ER_under": 1,
+   "ER_over": 0,
+   "GR": 16,
+   "GR_under": 0,
+   "GR_over": 0,
+   "ED": 16,
+   "ED_under": 0,
+   "ED_over": 0,
+   "BN": 16,
+   "BN_under": 0,
+   "BN_over": 0
+  },
+  "linear|all": {
+   "n": 32,
+   "FUSE": 24,
+   "FUSE_under": 0,
+   "FUSE_over": 8,
+   "KG": 24,
+   "KG_under": 0,
+   "KG_over": 8,
+   "PLF": 32,
+   "PLF_under": 0,
+   "PLF_over": 0,
+   "ER": 24,
+   "ER_under": 8,
+   "ER_over": 0,
+   "GR": 32,
+   "GR_under": 0,
+   "GR_over": 0,
+   "ED": 32,
+   "ED_under": 0,
+   "ED_over": 0,
+   "BN": 32,
+   "BN_under": 0,
+   "BN_over": 0
+  },
+  "nonlinear_equal|100": {
+   "n": 64,
+   "FUSE": 64,
+   "FUSE_under": 0,
+   "FUSE_over": 0,
+   "KG": 53,
+   "KG_under": 11,
+   "KG_over": 0,
+   "PLF": 22,
+   "PLF_under": 0,
+   "PLF_over": 42,
+   "ER": 64,
+   "ER_under": 0,
+   "ER_over": 0,
+   "GR": 58,
+   "GR_under": 0,
+   "GR_over": 6,
+   "ED": 47,
+   "ED_under": 0,
+   "ED_over": 17,
+   "BN": 0,
+   "BN_under": 0,
+   "BN_over": 64
+  },
+  "nonlinear_equal|200": {
+   "n": 64,
+   "FUSE": 17,
+   "FUSE_under": 0,
+   "FUSE_over": 47,
+   "KG": 9,
+   "KG_under": 8,
+   "KG_over": 47,
+   "PLF": 1,
+   "PLF_under": 0,
+   "PLF_over": 63,
+   "ER": 64,
+   "ER_under": 0,
+   "ER_over": 0,
+   "GR": 59,
+   "GR_under": 0,
+   "GR_over": 5,
+   "ED": 47,
+   "ED_under": 0,
+   "ED_over": 17,
+   "BN": 0,
+   "BN_under": 0,
+   "BN_over": 64
+  },
+  "nonlinear_equal|all": {
+   "n": 128,
+   "FUSE": 81,
+   "FUSE_under": 0,
+   "FUSE_over": 47,
+   "KG": 62,
+   "KG_under": 19,
+   "KG_over": 47,
+   "PLF": 23,
+   "PLF_under": 0,
+   "PLF_over": 105,
+   "ER": 128,
+   "ER_under": 0,
+   "ER_over": 0,
+   "GR": 117,
+   "GR_under": 0,
+   "GR_over": 11,
+   "ED": 94,
+   "ED_under": 0,
+   "ED_over": 34,
+   "BN": 0,
+   "BN_under": 0,
+   "BN_over": 128
+  },
+  "nonlinear_dominant|100": {
+   "n": 40,
+   "FUSE": 40,
+   "FUSE_under": 0,
+   "FUSE_over": 0,
+   "KG": 40,
+   "KG_under": 0,
+   "KG_over": 0,
+   "PLF": 0,
+   "PLF_under": 0,
+   "PLF_over": 40,
+   "ER": 1,
+   "ER_under": 39,
+   "ER_over": 0,
+   "GR": 3,
+   "GR_under": 36,
+   "GR_over": 1,
+   "ED": 6,
+   "ED_under": 20,
+   "ED_over": 14,
+   "BN": 0,
+   "BN_under": 0,
+   "BN_over": 40
+  },
+  "nonlinear_dominant|200": {
+   "n": 40,
+   "FUSE": 0,
+   "FUSE_under": 0,
+   "FUSE_over": 40,
+   "KG": 0,
+   "KG_under": 0,
+   "KG_over": 40,
+   "PLF": 0,
+   "PLF_under": 0,
+   "PLF_over": 40,
+   "ER": 0,
+   "ER_under": 40,
+   "ER_over": 0,
+   "GR": 6,
+   "GR_under": 34,
+   "GR_over": 0,
+   "ED": 4,
+   "ED_under": 19,
+   "ED_over": 17,
+   "BN": 0,
+   "BN_under": 0,
+   "BN_over": 40
+  },
+  "nonlinear_dominant|all": {
+   "n": 80,
+   "FUSE": 40,
+   "FUSE_under": 0,
+   "FUSE_over": 40,
+   "KG": 40,
+   "KG_under": 0,
+   "KG_over": 40,
+   "PLF": 0,
+   "PLF_under": 0,
+   "PLF_over": 80,
+   "ER": 1,
+   "ER_under": 79,
+   "ER_over": 0,
+   "GR": 9,
+   "GR_under": 70,
+   "GR_over": 1,
+   "ED": 10,
+   "ED_under": 39,
+   "ED_over": 31,
+   "BN": 0,
+   "BN_under": 0,
+   "BN_over": 80
+  }
+ },
+ "total": {
+  "n": 240,
+  "FUSE": 145,
+  "FUSE_under": 0,
+  "FUSE_over": 95,
+  "KG": 126,
+  "KG_under": 19,
+  "KG_over": 95,
+  "PLF": 55,
+  "PLF_under": 0,
+  "PLF_over": 185,
+  "ER": 153,
+  "ER_under": 87,
+  "ER_over": 0,
+  "GR": 158,
+  "GR_under": 70,
+  "GR_over": 12,
+  "ED": 136,
+  "ED_under": 39,
+  "ED_over": 65,
+  "BN": 32,
+  "BN_under": 0,
+  "BN_over": 208
+ },
+ "paired": {
+  "KG": [
+   19,
+   0
+  ],
+  "PLF": [
+   98,
+   8
+  ],
+  "ER": [
+   46,
+   54
+  ],
+  "GR": [
+   43,
+   56
+  ],
+  "ED": [
+   53,
+   44
+  ],
+  "BN": [
+   121,
+   8
+  ]
+ },
+ "nonlinear_KG_vs_PLF": {
+  "n": 208,
+  "KG": 102,
+  "PLF": 23
+ },
+ "fuse_fail": [
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 0,
+   "k": 1,
+   "G2": 62,
+   "G1": 62,
+   "G2_by_sigma": [
+    62,
+    62,
+    62,
+    62
+   ],
+   "G1_by_sigma": [
+    62,
+    62,
+    1,
+    1
+   ],
+   "FUSE": 62,
+   "ER": 1,
+   "GR": 1,
+   "ED": 8,
+   "BN": 6,
+   "PLF": 7,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 4,
+   "k": 1,
+   "G2": 62,
+   "G1": 62,
+   "G2_by_sigma": [
+    62,
+    62,
+    62,
+    62
+   ],
+   "G1_by_sigma": [
+    62,
+    62,
+    1,
+    1
+   ],
+   "FUSE": 62,
+   "ER": 1,
+   "GR": 5,
+   "ED": 7,
+   "BN": 5,
+   "PLF": 7,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "rep": 4,
+   "k": 1,
+   "G2": 39,
+   "G1": 1,
+   "G2_by_sigma": [
+    39,
+    39,
+    39,
+    1
+   ],
+   "G1_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 39,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 3,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 0,
+   "k": 3,
+   "G2": 66,
+   "G1": 3,
+   "G2_by_sigma": [
+    66,
+    66,
+    3,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 66,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 57,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 4,
+   "k": 3,
+   "G2": 66,
+   "G1": 3,
+   "G2_by_sigma": [
+    66,
+    66,
+    66,
+    66
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 66,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 35,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 3,
+   "rep": 0,
+   "k": 3,
+   "G2": 55,
+   "G1": 3,
+   "G2_by_sigma": [
+    55,
+    55,
+    55,
+    55
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 55,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 15,
+   "label": "nonlinear k=3 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 0,
+   "k": 3,
+   "G2": 60,
+   "G1": 60,
+   "G2_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "G1_by_sigma": [
+    60,
+    60,
+    3,
+    3
+   ],
+   "FUSE": 60,
+   "ER": 1,
+   "GR": 3,
+   "ED": 4,
+   "BN": 10,
+   "PLF": 26,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 4,
+   "k": 3,
+   "G2": 60,
+   "G1": 60,
+   "G2_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "G1_by_sigma": [
+    60,
+    60,
+    60,
+    3
+   ],
+   "FUSE": 60,
+   "ER": 1,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 24,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 0,
+   "k": 3,
+   "G2": 39,
+   "G1": 39,
+   "G2_by_sigma": [
+    39,
+    39,
+    39,
+    39
+   ],
+   "G1_by_sigma": [
+    39,
+    39,
+    3,
+    3
+   ],
+   "FUSE": 39,
+   "ER": 1,
+   "GR": 1,
+   "ED": 4,
+   "BN": 9,
+   "PLF": 12,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 4,
+   "k": 3,
+   "G2": 38,
+   "G1": 38,
+   "G2_by_sigma": [
+    38,
+    38,
+    38,
+    38
+   ],
+   "G1_by_sigma": [
+    38,
+    38,
+    3,
+    3
+   ],
+   "FUSE": 38,
+   "ER": 1,
+   "GR": 1,
+   "ED": 4,
+   "BN": 10,
+   "PLF": 10,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 0,
+   "k": 5,
+   "G2": 83,
+   "G1": 83,
+   "G2_by_sigma": [
+    83,
+    83,
+    83,
+    83
+   ],
+   "G1_by_sigma": [
+    83,
+    83,
+    1,
+    4
+   ],
+   "FUSE": 83,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 4,
+   "k": 5,
+   "G2": 73,
+   "G1": 73,
+   "G2_by_sigma": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "G1_by_sigma": [
+    73,
+    73,
+    1,
+    1
+   ],
+   "FUSE": 73,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 0,
+   "k": 5,
+   "G2": 57,
+   "G1": 57,
+   "G2_by_sigma": [
+    57,
+    57,
+    57,
+    57
+   ],
+   "G1_by_sigma": [
+    57,
+    57,
+    54,
+    5
+   ],
+   "FUSE": 57,
+   "ER": 1,
+   "GR": 1,
+   "ED": 4,
+   "BN": 10,
+   "PLF": 31,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 4,
+   "k": 5,
+   "G2": 61,
+   "G1": 61,
+   "G2_by_sigma": [
+    61,
+    61,
+    61,
+    61
+   ],
+   "G1_by_sigma": [
+    61,
+    61,
+    56,
+    4
+   ],
+   "FUSE": 61,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 27,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 0,
+   "k": 5,
+   "G2": 38,
+   "G1": 38,
+   "G2_by_sigma": [
+    38,
+    38,
+    38,
+    38
+   ],
+   "G1_by_sigma": [
+    38,
+    38,
+    38,
+    5
+   ],
+   "FUSE": 38,
+   "ER": 1,
+   "GR": 1,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 20,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 4,
+   "k": 5,
+   "G2": 37,
+   "G1": 37,
+   "G2_by_sigma": [
+    37,
+    37,
+    37,
+    37
+   ],
+   "G1_by_sigma": [
+    37,
+    37,
+    37,
+    5
+   ],
+   "FUSE": 37,
+   "ER": 1,
+   "GR": 1,
+   "ED": 8,
+   "BN": 10,
+   "PLF": 8,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 0,
+   "k": 7,
+   "G2": 75,
+   "G1": 75,
+   "G2_by_sigma": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "G1_by_sigma": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "FUSE": 75,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 4,
+   "k": 7,
+   "G2": 70,
+   "G1": 70,
+   "G2_by_sigma": [
+    70,
+    70,
+    70,
+    70
+   ],
+   "G1_by_sigma": [
+    70,
+    70,
+    70,
+    70
+   ],
+   "FUSE": 70,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 0,
+   "k": 7,
+   "G2": 65,
+   "G1": 65,
+   "G2_by_sigma": [
+    65,
+    65,
+    65,
+    65
+   ],
+   "G1_by_sigma": [
+    65,
+    65,
+    65,
+    4
+   ],
+   "FUSE": 65,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 31,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 4,
+   "k": 7,
+   "G2": 58,
+   "G1": 58,
+   "G2_by_sigma": [
+    58,
+    58,
+    58,
+    58
+   ],
+   "G1_by_sigma": [
+    58,
+    58,
+    58,
+    58
+   ],
+   "FUSE": 58,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 34,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 0,
+   "k": 5,
+   "G2": 34,
+   "G1": 4,
+   "G2_by_sigma": [
+    34,
+    34,
+    34,
+    34
+   ],
+   "G1_by_sigma": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "FUSE": 34,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 4,
+   "k": 5,
+   "G2": 33,
+   "G1": 33,
+   "G2_by_sigma": [
+    33,
+    33,
+    33,
+    33
+   ],
+   "G1_by_sigma": [
+    33,
+    33,
+    4,
+    4
+   ],
+   "FUSE": 33,
+   "ER": 1,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 1,
+   "k": 1,
+   "G2": 59,
+   "G1": 59,
+   "G2_by_sigma": [
+    59,
+    59,
+    59,
+    59
+   ],
+   "G1_by_sigma": [
+    59,
+    59,
+    1,
+    1
+   ],
+   "FUSE": 59,
+   "ER": 1,
+   "GR": 1,
+   "ED": 7,
+   "BN": 5,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 5,
+   "k": 1,
+   "G2": 61,
+   "G1": 1,
+   "G2_by_sigma": [
+    61,
+    61,
+    61,
+    61
+   ],
+   "G1_by_sigma": [
+    61,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 61,
+   "ER": 1,
+   "GR": 3,
+   "ED": 7,
+   "BN": 5,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "rep": 1,
+   "k": 1,
+   "G2": 39,
+   "G1": 1,
+   "G2_by_sigma": [
+    39,
+    39,
+    39,
+    39
+   ],
+   "G1_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 39,
+   "ER": 1,
+   "GR": 1,
+   "ED": 6,
+   "BN": 4,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "rep": 5,
+   "k": 1,
+   "G2": 42,
+   "G1": 1,
+   "G2_by_sigma": [
+    42,
+    42,
+    42,
+    42
+   ],
+   "G1_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 42,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 3,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 1,
+   "k": 3,
+   "G2": 74,
+   "G1": 3,
+   "G2_by_sigma": [
+    74,
+    74,
+    3,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 74,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 40,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 5,
+   "k": 3,
+   "G2": 70,
+   "G1": 3,
+   "G2_by_sigma": [
+    70,
+    70,
+    3,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 70,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 52,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 3,
+   "rep": 1,
+   "k": 3,
+   "G2": 49,
+   "G1": 3,
+   "G2_by_sigma": [
+    49,
+    49,
+    49,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 49,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 26,
+   "label": "nonlinear k=3 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 1,
+   "k": 3,
+   "G2": 57,
+   "G1": 57,
+   "G2_by_sigma": [
+    57,
+    57,
+    57,
+    57
+   ],
+   "G1_by_sigma": [
+    57,
+    57,
+    57,
+    3
+   ],
+   "FUSE": 57,
+   "ER": 1,
+   "GR": 1,
+   "ED": 4,
+   "BN": 10,
+   "PLF": 26,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 5,
+   "k": 3,
+   "G2": 62,
+   "G1": 62,
+   "G2_by_sigma": [
+    62,
+    62,
+    62,
+    62
+   ],
+   "G1_by_sigma": [
+    62,
+    62,
+    3,
+    3
+   ],
+   "FUSE": 62,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 16,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 1,
+   "k": 3,
+   "G2": 39,
+   "G1": 3,
+   "G2_by_sigma": [
+    39,
+    39,
+    39,
+    39
+   ],
+   "G1_by_sigma": [
+    39,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 39,
+   "ER": 1,
+   "GR": 3,
+   "ED": 3,
+   "BN": 8,
+   "PLF": 19,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 5,
+   "k": 3,
+   "G2": 39,
+   "G1": 3,
+   "G2_by_sigma": [
+    39,
+    39,
+    39,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 39,
+   "ER": 1,
+   "GR": 3,
+   "ED": 3,
+   "BN": 8,
+   "PLF": 10,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 1,
+   "k": 5,
+   "G2": 75,
+   "G1": 75,
+   "G2_by_sigma": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "G1_by_sigma": [
+    75,
+    75,
+    1,
+    1
+   ],
+   "FUSE": 75,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 5,
+   "k": 5,
+   "G2": 77,
+   "G1": 77,
+   "G2_by_sigma": [
+    77,
+    77,
+    77,
+    77
+   ],
+   "G1_by_sigma": [
+    77,
+    77,
+    1,
+    1
+   ],
+   "FUSE": 77,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 1,
+   "k": 5,
+   "G2": 56,
+   "G1": 56,
+   "G2_by_sigma": [
+    56,
+    56,
+    56,
+    56
+   ],
+   "G1_by_sigma": [
+    56,
+    56,
+    56,
+    56
+   ],
+   "FUSE": 56,
+   "ER": 1,
+   "GR": 1,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 31,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 5,
+   "k": 5,
+   "G2": 57,
+   "G1": 57,
+   "G2_by_sigma": [
+    57,
+    57,
+    57,
+    57
+   ],
+   "G1_by_sigma": [
+    57,
+    57,
+    57,
+    57
+   ],
+   "FUSE": 57,
+   "ER": 1,
+   "GR": 1,
+   "ED": 10,
+   "BN": 10,
+   "PLF": 28,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 1,
+   "k": 5,
+   "G2": 41,
+   "G1": 41,
+   "G2_by_sigma": [
+    39,
+    41,
+    41,
+    41
+   ],
+   "G1_by_sigma": [
+    41,
+    41,
+    5,
+    5
+   ],
+   "FUSE": 41,
+   "ER": 1,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 12,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 5,
+   "k": 5,
+   "G2": 36,
+   "G1": 36,
+   "G2_by_sigma": [
+    36,
+    36,
+    36,
+    36
+   ],
+   "G1_by_sigma": [
+    36,
+    36,
+    36,
+    5
+   ],
+   "FUSE": 36,
+   "ER": 1,
+   "GR": 1,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 16,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 1,
+   "k": 7,
+   "G2": 73,
+   "G1": 73,
+   "G2_by_sigma": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "G1_by_sigma": [
+    73,
+    73,
+    73,
+    1
+   ],
+   "FUSE": 73,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 5,
+   "k": 7,
+   "G2": 69,
+   "G1": 69,
+   "G2_by_sigma": [
+    69,
+    69,
+    69,
+    69
+   ],
+   "G1_by_sigma": [
+    69,
+    69,
+    69,
+    69
+   ],
+   "FUSE": 69,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 1,
+   "k": 7,
+   "G2": 56,
+   "G1": 56,
+   "G2_by_sigma": [
+    56,
+    56,
+    56,
+    56
+   ],
+   "G1_by_sigma": [
+    56,
+    56,
+    4,
+    4
+   ],
+   "FUSE": 56,
+   "ER": 1,
+   "GR": 1,
+   "ED": 4,
+   "BN": 10,
+   "PLF": 42,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 5,
+   "k": 7,
+   "G2": 54,
+   "G1": 54,
+   "G2_by_sigma": [
+    54,
+    54,
+    54,
+    54
+   ],
+   "G1_by_sigma": [
+    54,
+    54,
+    54,
+    54
+   ],
+   "FUSE": 54,
+   "ER": 1,
+   "GR": 2,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 43,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 1,
+   "k": 5,
+   "G2": 31,
+   "G1": 31,
+   "G2_by_sigma": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "G1_by_sigma": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "FUSE": 31,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 5,
+   "k": 5,
+   "G2": 37,
+   "G1": 37,
+   "G2_by_sigma": [
+    37,
+    37,
+    37,
+    37
+   ],
+   "G1_by_sigma": [
+    37,
+    37,
+    37,
+    37
+   ],
+   "FUSE": 37,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 14,
+   "rep": 1,
+   "k": 3,
+   "G2": 52,
+   "G1": 3,
+   "G2_by_sigma": [
+    52,
+    52,
+    3,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 52,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 36,
+   "label": "nonlinear k=3 equal t3 τ=0.2"
+  },
+  {
+   "d": 200,
+   "cell": 14,
+   "rep": 5,
+   "k": 3,
+   "G2": 53,
+   "G1": 53,
+   "G2_by_sigma": [
+    53,
+    53,
+    53,
+    53
+   ],
+   "G1_by_sigma": [
+    53,
+    53,
+    53,
+    53
+   ],
+   "FUSE": 53,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 14,
+   "label": "nonlinear k=3 equal t3 τ=0.2"
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 2,
+   "k": 1,
+   "G2": 61,
+   "G1": 61,
+   "G2_by_sigma": [
+    61,
+    61,
+    61,
+    61
+   ],
+   "G1_by_sigma": [
+    61,
+    61,
+    1,
+    1
+   ],
+   "FUSE": 61,
+   "ER": 1,
+   "GR": 3,
+   "ED": 7,
+   "BN": 5,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 6,
+   "k": 1,
+   "G2": 62,
+   "G1": 62,
+   "G2_by_sigma": [
+    62,
+    62,
+    62,
+    62
+   ],
+   "G1_by_sigma": [
+    62,
+    62,
+    1,
+    1
+   ],
+   "FUSE": 62,
+   "ER": 1,
+   "GR": 3,
+   "ED": 8,
+   "BN": 5,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "rep": 2,
+   "k": 1,
+   "G2": 37,
+   "G1": 1,
+   "G2_by_sigma": [
+    37,
+    37,
+    37,
+    37
+   ],
+   "G1_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 37,
+   "ER": 1,
+   "GR": 1,
+   "ED": 6,
+   "BN": 3,
+   "PLF": 4,
+   "label": "nonlinear k=1 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "rep": 6,
+   "k": 1,
+   "G2": 39,
+   "G1": 1,
+   "G2_by_sigma": [
+    1,
+    39,
+    39,
+    39
+   ],
+   "G1_by_sigma": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 39,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 3,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 2,
+   "k": 3,
+   "G2": 63,
+   "G1": 3,
+   "G2_by_sigma": [
+    63,
+    63,
+    63,
+    63
+   ],
+   "G1_by_sigma": [
+    63,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 63,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 46,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 6,
+   "k": 3,
+   "G2": 66,
+   "G1": 3,
+   "G2_by_sigma": [
+    66,
+    66,
+    66,
+    66
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 66,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 39,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 2,
+   "k": 3,
+   "G2": 60,
+   "G1": 60,
+   "G2_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "G1_by_sigma": [
+    60,
+    60,
+    3,
+    3
+   ],
+   "FUSE": 60,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 18,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 6,
+   "k": 3,
+   "G2": 64,
+   "G1": 3,
+   "G2_by_sigma": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 64,
+   "ER": 1,
+   "GR": 1,
+   "ED": 4,
+   "BN": 10,
+   "PLF": 28,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 2,
+   "k": 3,
+   "G2": 41,
+   "G1": 3,
+   "G2_by_sigma": [
+    41,
+    41,
+    3,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 41,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 9,
+   "PLF": 11,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 6,
+   "k": 3,
+   "G2": 38,
+   "G1": 38,
+   "G2_by_sigma": [
+    38,
+    38,
+    38,
+    38
+   ],
+   "G1_by_sigma": [
+    38,
+    38,
+    38,
+    3
+   ],
+   "FUSE": 38,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 9,
+   "PLF": 19,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 2,
+   "k": 5,
+   "G2": 87,
+   "G1": 87,
+   "G2_by_sigma": [
+    87,
+    87,
+    87,
+    87
+   ],
+   "G1_by_sigma": [
+    87,
+    87,
+    1,
+    4
+   ],
+   "FUSE": 87,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 6,
+   "k": 5,
+   "G2": 80,
+   "G1": 80,
+   "G2_by_sigma": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "G1_by_sigma": [
+    80,
+    80,
+    1,
+    1
+   ],
+   "FUSE": 80,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 2,
+   "k": 5,
+   "G2": 58,
+   "G1": 58,
+   "G2_by_sigma": [
+    58,
+    58,
+    58,
+    58
+   ],
+   "G1_by_sigma": [
+    58,
+    58,
+    58,
+    4
+   ],
+   "FUSE": 58,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 29,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 6,
+   "k": 5,
+   "G2": 60,
+   "G1": 60,
+   "G2_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "G1_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "FUSE": 60,
+   "ER": 1,
+   "GR": 1,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 26,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 2,
+   "k": 5,
+   "G2": 42,
+   "G1": 42,
+   "G2_by_sigma": [
+    42,
+    42,
+    42,
+    42
+   ],
+   "G1_by_sigma": [
+    42,
+    42,
+    5,
+    5
+   ],
+   "FUSE": 42,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 9,
+   "PLF": 9,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 6,
+   "k": 5,
+   "G2": 38,
+   "G1": 38,
+   "G2_by_sigma": [
+    38,
+    38,
+    38,
+    38
+   ],
+   "G1_by_sigma": [
+    38,
+    38,
+    38,
+    38
+   ],
+   "FUSE": 38,
+   "ER": 1,
+   "GR": 1,
+   "ED": 8,
+   "BN": 10,
+   "PLF": 8,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 2,
+   "k": 7,
+   "G2": 72,
+   "G1": 72,
+   "G2_by_sigma": [
+    72,
+    72,
+    72,
+    72
+   ],
+   "G1_by_sigma": [
+    72,
+    72,
+    72,
+    72
+   ],
+   "FUSE": 72,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 6,
+   "k": 7,
+   "G2": 73,
+   "G1": 73,
+   "G2_by_sigma": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "G1_by_sigma": [
+    73,
+    73,
+    73,
+    72
+   ],
+   "FUSE": 73,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 2,
+   "k": 7,
+   "G2": 61,
+   "G1": 61,
+   "G2_by_sigma": [
+    61,
+    61,
+    61,
+    61
+   ],
+   "G1_by_sigma": [
+    61,
+    61,
+    61,
+    4
+   ],
+   "FUSE": 61,
+   "ER": 1,
+   "GR": 1,
+   "ED": 4,
+   "BN": 10,
+   "PLF": 52,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 6,
+   "k": 7,
+   "G2": 64,
+   "G1": 64,
+   "G2_by_sigma": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "G1_by_sigma": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "FUSE": 64,
+   "ER": 1,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 48,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 2,
+   "k": 5,
+   "G2": 35,
+   "G1": 35,
+   "G2_by_sigma": [
+    35,
+    35,
+    35,
+    35
+   ],
+   "G1_by_sigma": [
+    35,
+    35,
+    35,
+    4
+   ],
+   "FUSE": 35,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 6,
+   "k": 5,
+   "G2": 35,
+   "G1": 35,
+   "G2_by_sigma": [
+    35,
+    35,
+    35,
+    35
+   ],
+   "G1_by_sigma": [
+    35,
+    35,
+    35,
+    4
+   ],
+   "FUSE": 35,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 14,
+   "rep": 2,
+   "k": 3,
+   "G2": 53,
+   "G1": 3,
+   "G2_by_sigma": [
+    53,
+    53,
+    53,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 53,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 46,
+   "label": "nonlinear k=3 equal t3 τ=0.2"
+  },
+  {
+   "d": 200,
+   "cell": 14,
+   "rep": 6,
+   "k": 3,
+   "G2": 52,
+   "G1": 3,
+   "G2_by_sigma": [
+    52,
+    52,
+    52,
+    52
+   ],
+   "G1_by_sigma": [
+    52,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 52,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 40,
+   "label": "nonlinear k=3 equal t3 τ=0.2"
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 3,
+   "k": 1,
+   "G2": 60,
+   "G1": 60,
+   "G2_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "G1_by_sigma": [
+    60,
+    60,
+    1,
+    1
+   ],
+   "FUSE": 60,
+   "ER": 1,
+   "GR": 1,
+   "ED": 8,
+   "BN": 5,
+   "PLF": 6,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 0,
+   "rep": 7,
+   "k": 1,
+   "G2": 55,
+   "G1": 55,
+   "G2_by_sigma": [
+    59,
+    55,
+    55,
+    55
+   ],
+   "G1_by_sigma": [
+    55,
+    55,
+    1,
+    1
+   ],
+   "FUSE": 55,
+   "ER": 1,
+   "GR": 3,
+   "ED": 7,
+   "BN": 5,
+   "PLF": 6,
+   "label": "nonlinear k=1 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "rep": 3,
+   "k": 1,
+   "G2": 33,
+   "G1": 1,
+   "G2_by_sigma": [
+    33,
+    33,
+    33,
+    33
+   ],
+   "G1_by_sigma": [
+    33,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 33,
+   "ER": 1,
+   "GR": 1,
+   "ED": 6,
+   "BN": 3,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 1,
+   "rep": 7,
+   "k": 1,
+   "G2": 36,
+   "G1": 1,
+   "G2_by_sigma": [
+    36,
+    36,
+    36,
+    36
+   ],
+   "G1_by_sigma": [
+    36,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 36,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 4,
+   "PLF": 5,
+   "label": "nonlinear k=1 equal τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 3,
+   "k": 3,
+   "G2": 60,
+   "G1": 3,
+   "G2_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 60,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 38,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 2,
+   "rep": 7,
+   "k": 3,
+   "G2": 60,
+   "G1": 3,
+   "G2_by_sigma": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 60,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 39,
+   "label": "nonlinear k=3 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 3,
+   "k": 3,
+   "G2": 57,
+   "G1": 57,
+   "G2_by_sigma": [
+    57,
+    57,
+    57,
+    57
+   ],
+   "G1_by_sigma": [
+    57,
+    57,
+    57,
+    3
+   ],
+   "FUSE": 57,
+   "ER": 1,
+   "GR": 1,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 20,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 4,
+   "rep": 7,
+   "k": 3,
+   "G2": 57,
+   "G1": 3,
+   "G2_by_sigma": [
+    57,
+    57,
+    57,
+    57
+   ],
+   "G1_by_sigma": [
+    57,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 57,
+   "ER": 1,
+   "GR": 1,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 25,
+   "label": "nonlinear k=3 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 3,
+   "k": 3,
+   "G2": 40,
+   "G1": 3,
+   "G2_by_sigma": [
+    40,
+    40,
+    40,
+    40
+   ],
+   "G1_by_sigma": [
+    40,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 40,
+   "ER": 1,
+   "GR": 3,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 10,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 5,
+   "rep": 7,
+   "k": 3,
+   "G2": 42,
+   "G1": 3,
+   "G2_by_sigma": [
+    42,
+    42,
+    42,
+    42
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 42,
+   "ER": 1,
+   "GR": 3,
+   "ED": 4,
+   "BN": 9,
+   "PLF": 12,
+   "label": "nonlinear k=3 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 3,
+   "k": 5,
+   "G2": 73,
+   "G1": 1,
+   "G2_by_sigma": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "G1_by_sigma": [
+    73,
+    1,
+    1,
+    1
+   ],
+   "FUSE": 73,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 6,
+   "rep": 7,
+   "k": 5,
+   "G2": 85,
+   "G1": 1,
+   "G2_by_sigma": [
+    85,
+    85,
+    85,
+    85
+   ],
+   "G1_by_sigma": [
+    85,
+    83,
+    1,
+    1
+   ],
+   "FUSE": 85,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=5 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 3,
+   "k": 5,
+   "G2": 58,
+   "G1": 58,
+   "G2_by_sigma": [
+    58,
+    58,
+    58,
+    58
+   ],
+   "G1_by_sigma": [
+    58,
+    58,
+    58,
+    58
+   ],
+   "FUSE": 58,
+   "ER": 1,
+   "GR": 1,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 30,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 8,
+   "rep": 7,
+   "k": 5,
+   "G2": 58,
+   "G1": 58,
+   "G2_by_sigma": [
+    58,
+    58,
+    58,
+    58
+   ],
+   "G1_by_sigma": [
+    58,
+    58,
+    58,
+    4
+   ],
+   "FUSE": 58,
+   "ER": 1,
+   "GR": 1,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 28,
+   "label": "nonlinear k=5 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 3,
+   "k": 5,
+   "G2": 43,
+   "G1": 43,
+   "G2_by_sigma": [
+    43,
+    44,
+    44,
+    43
+   ],
+   "G1_by_sigma": [
+    43,
+    43,
+    5,
+    5
+   ],
+   "FUSE": 43,
+   "ER": 1,
+   "GR": 1,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 20,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 9,
+   "rep": 7,
+   "k": 5,
+   "G2": 45,
+   "G1": 5,
+   "G2_by_sigma": [
+    45,
+    45,
+    43,
+    43
+   ],
+   "G1_by_sigma": [
+    43,
+    5,
+    5,
+    5
+   ],
+   "FUSE": 45,
+   "ER": 1,
+   "GR": 1,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 12,
+   "label": "nonlinear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 3,
+   "k": 7,
+   "G2": 73,
+   "G1": 73,
+   "G2_by_sigma": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "G1_by_sigma": [
+    73,
+    73,
+    73,
+    72
+   ],
+   "FUSE": 73,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 10,
+   "rep": 7,
+   "k": 7,
+   "G2": 72,
+   "G1": 72,
+   "G2_by_sigma": [
+    72,
+    72,
+    72,
+    72
+   ],
+   "G1_by_sigma": [
+    72,
+    72,
+    72,
+    72
+   ],
+   "FUSE": 72,
+   "ER": 7,
+   "GR": 7,
+   "ED": 7,
+   "BN": 10,
+   "PLF": 64,
+   "label": "nonlinear k=7 equal τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 3,
+   "k": 7,
+   "G2": 58,
+   "G1": 58,
+   "G2_by_sigma": [
+    58,
+    58,
+    58,
+    58
+   ],
+   "G1_by_sigma": [
+    58,
+    58,
+    58,
+    56
+   ],
+   "FUSE": 58,
+   "ER": 1,
+   "GR": 1,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 37,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 11,
+   "rep": 7,
+   "k": 7,
+   "G2": 59,
+   "G1": 59,
+   "G2_by_sigma": [
+    59,
+    59,
+    59,
+    59
+   ],
+   "G1_by_sigma": [
+    59,
+    59,
+    59,
+    4
+   ],
+   "FUSE": 59,
+   "ER": 1,
+   "GR": 1,
+   "ED": 2,
+   "BN": 10,
+   "PLF": 28,
+   "label": "nonlinear k=7 dominant τ=0.1"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 3,
+   "k": 5,
+   "G2": 32,
+   "G1": 32,
+   "G2_by_sigma": [
+    32,
+    32,
+    32,
+    32
+   ],
+   "G1_by_sigma": [
+    32,
+    32,
+    32,
+    32
+   ],
+   "FUSE": 32,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 12,
+   "rep": 7,
+   "k": 5,
+   "G2": 38,
+   "G1": 38,
+   "G2_by_sigma": [
+    38,
+    38,
+    38,
+    38
+   ],
+   "G1_by_sigma": [
+    38,
+    38,
+    4,
+    4
+   ],
+   "FUSE": 38,
+   "ER": 5,
+   "GR": 5,
+   "ED": 5,
+   "BN": 5,
+   "PLF": 5,
+   "label": "linear k=5 dominant τ=0.3"
+  },
+  {
+   "d": 200,
+   "cell": 14,
+   "rep": 3,
+   "k": 3,
+   "G2": 54,
+   "G1": 3,
+   "G2_by_sigma": [
+    54,
+    54,
+    54,
+    54
+   ],
+   "G1_by_sigma": [
+    54,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 54,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 40,
+   "label": "nonlinear k=3 equal t3 τ=0.2"
+  },
+  {
+   "d": 200,
+   "cell": 14,
+   "rep": 7,
+   "k": 3,
+   "G2": 57,
+   "G1": 3,
+   "G2_by_sigma": [
+    57,
+    57,
+    57,
+    3
+   ],
+   "G1_by_sigma": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "FUSE": 57,
+   "ER": 3,
+   "GR": 3,
+   "ED": 3,
+   "BN": 10,
+   "PLF": 37,
+   "label": "nonlinear k=3 equal t3 τ=0.2"
+  }
+ ],
+ "fallback": {
+  "n": 23,
+  "correct_after": 15
+ }
+}
